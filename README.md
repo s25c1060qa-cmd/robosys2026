@@ -34,7 +34,14 @@ $ echo 15 | ./timediff 韓国
 15.0
 ```
 ## テスト結果
-<img width="771" height="105" alt="image" src="https://github.com/user-attachments/assets/85eef7d4-c8ad-4fcb-92ab-0b99b1fbd905" />
+```text
+$ bash ./test.bash
+エラー: 時刻は数字で入力してください
+エラー: 登録されていない国名か、不正な経度です
+エラー: 経度は-180から180の間で入力してください
+OK
+$ echo $?
+0
 
 ## ライセンス
 - このソフトウェアパッケージは、3条項BSDライセンスの下、再頒布および使用が許可されます。
